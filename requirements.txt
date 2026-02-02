@@ -1,0 +1,14 @@
+streamlit
+crewai
+crewai-tools
+langchain
+langchain-google-genai
+google-generativeai
+pandas
+python-dotenv
+pydantic
+requests
+beautifulsoup4
+lxml
+openpyxl
+plotly
